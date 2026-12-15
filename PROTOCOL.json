@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "paper_scope": "Charikar STOC2002 section3 angular hyperplane sketches; not section5 ANN structure",
+  "seeds": [
+    2026121501,
+    2026121502,
+    2026121503,
+    2026121504,
+    2026121505,
+    2026121506,
+    2026121507,
+    2026121508
+  ],
+  "thresholds": [
+    {
+      "id": "cos_4_5",
+      "numerator": 4,
+      "denominator": 5
+    },
+    {
+      "id": "cos_9_10",
+      "numerator": 9,
+      "denominator": 10
+    }
+  ],
+  "checkpoints": [
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "fixed_point_budgets": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "fixed_confidence_budgets": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "alpha_numerator": 1,
+  "alpha_denominator": 100,
+  "numeric_guard": 1e-12,
+  "primary_comparator": "fixed_confidence_512",
+  "primary_candidate": "adaptive_confidence",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 314159,
+  "features": 617,
+  "gallery_rows": 6238,
+  "query_rows": 1559,
+  "distinct_pairs": 9725042,
+  "pair_seed_streams": 77800336,
+  "pair_seed_threshold_evaluations_per_arm": 155600672,
+  "targets_used": false,
+  "outcomes_scored": false,
+  "cpu_threads": 1,
+  "gpu_mps_use": false
+}

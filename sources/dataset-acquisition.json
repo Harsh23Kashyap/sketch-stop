@@ -1,0 +1,36 @@
+{
+  "url": "https://archive.ics.uci.edu/static/public/54/isolet.zip",
+  "bytes": 10072073,
+  "sha256": "fe2e0d45f1057d112e051d309070992fc178e7f6922cc7b4e8b2bd310303a053",
+  "files": [
+    {
+      "name": "Index",
+      "size": 189,
+      "compressed_size": 113
+    },
+    {
+      "name": "isolet.info",
+      "size": 7597,
+      "compressed_size": 2615
+    },
+    {
+      "name": "isolet.names",
+      "size": 11068,
+      "compressed_size": 1378
+    },
+    {
+      "name": "isolet1+2+3+4.data.Z",
+      "size": 8072090,
+      "compressed_size": 8055984
+    },
+    {
+      "name": "isolet5.data.Z",
+      "size": 2015325,
+      "compressed_size": 2011377
+    }
+  ],
+  "license_source": "https://archive.ics.uci.edu/dataset/54/isolet",
+  "license": "CC BY 4.0 as stated by UCI; credit Cole and Fanty, DOI10.24432/C51G69",
+  "evaluation_started": false,
+  "alternative_source_note": "SIFT official web host certificate mismatched; canonical FTP endpoint opened (archive length5305734) but license page not verified. No SIFT archive downloaded or scored."
+}

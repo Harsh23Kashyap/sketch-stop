@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "distinct_pairs": 9725042,
+  "pair_seed_streams_checked": 77800336,
+  "query_records_checked": 249440,
+  "per_arm_pair_seed_threshold_evaluations": 155600672,
+  "seeds": [
+    {
+      "seed": 2026121501,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    },
+    {
+      "seed": 2026121502,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    },
+    {
+      "seed": 2026121503,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    },
+    {
+      "seed": 2026121504,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    },
+    {
+      "seed": 2026121505,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    },
+    {
+      "seed": 2026121506,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    },
+    {
+      "seed": 2026121507,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    },
+    {
+      "seed": 2026121508,
+      "pairs": 9725042,
+      "query_records": 31180,
+      "all_prefixes_decisions_stops_and_counters_match": true,
+      "checker_exact_sign_exceptions": {
+        "gallery": 0,
+        "queries": 0
+      }
+    }
+  ],
+  "independence": "No runner/generator/kernel imports; scalar integer norms, feature-wise outer-product dot reduction, separate exact-sign reconstruction and bitwise cumulative Hamming checks.",
+  "limitations": "Shares NumPy and Python runtime; counters check defined kernel units, not CPU hardware events or proof of ideal PRNG randomness."
+}

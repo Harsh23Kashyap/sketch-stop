@@ -1,0 +1,13 @@
+Font: Fraunces
+Designer: Undercase Type, Phaedra Charles, Flavia Zimbardi
+Licence: SIL Open Font License 1.1 (ofl/)
+Licence files: OFL.txt
+Source: https://fonts.google.com/specimen/Fraunces
+CSS2 request: https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap
+Retrieved: 2026-12-15 (UTC) by fonts.py (/ui skill)
+Files:
+  fraunces-italic-100-900-latin.woff2  (italic 100 900, latin)
+  fraunces-normal-100-900-latin.woff2  (normal 100 900, latin)
+  OFL.txt  (licence)
+
+Licence reminder: keep the licence file with the fonts; do not sell the fonts on their own.

@@ -1,0 +1,57 @@
+{
+  "truth": {
+    "path": "truth.npy.gz",
+    "shape": [
+      2,
+      1559,
+      780
+    ],
+    "dtype": "|u1",
+    "npy_sha256": "e3068c0f63eccc865679ae3d0f37764f9e209ebe4da6c50af642b34303635edc",
+    "compressed_sha256": "9ad0551752046ee337c774981655dddec4517764375ccb9fdfa69f1c4b8f398c",
+    "npy_bytes": 2432168,
+    "compressed_bytes": 226530
+  },
+  "seeds": [
+    {
+      "seed": 2026121501,
+      "path": "seed-2026121501",
+      "evidence_sha256": "5609a4e3de3dba5541767fdcae6d0f959c7207a19a5b3c4bcb0765c5573750eb"
+    },
+    {
+      "seed": 2026121502,
+      "path": "seed-2026121502",
+      "evidence_sha256": "e593e89e1a0cc9b7c22a6df15752243fccb5dbe48d50b594b70950051d408a40"
+    },
+    {
+      "seed": 2026121503,
+      "path": "seed-2026121503",
+      "evidence_sha256": "a0ee085ed7891a45b25e3cd4787f7aee6164bd7d938c7b04a3b86d6e2d86a434"
+    },
+    {
+      "seed": 2026121504,
+      "path": "seed-2026121504",
+      "evidence_sha256": "d58ac874f8946925065ea685f8035d89d9eb1b56f09518c4358cf4eb31b18c71"
+    },
+    {
+      "seed": 2026121505,
+      "path": "seed-2026121505",
+      "evidence_sha256": "c650be09d089e2267061e174a5069ea831dd8b2365de295ecc48ceedbddb0484"
+    },
+    {
+      "seed": 2026121506,
+      "path": "seed-2026121506",
+      "evidence_sha256": "abff175906b21088da8f669808ce741a95369d9806b8df38cd8660db51309470"
+    },
+    {
+      "seed": 2026121507,
+      "path": "seed-2026121507",
+      "evidence_sha256": "46753bd5cd9ac4377e16bcdc8401a9a1422e513d82b3b3060e0c4ddeaf950eaa"
+    },
+    {
+      "seed": 2026121508,
+      "path": "seed-2026121508",
+      "evidence_sha256": "eeb29b10938608828245f0a6a6e04e7b4e7fdfd7b7e428e73ca2bd6b4673047b"
+    }
+  ]
+}

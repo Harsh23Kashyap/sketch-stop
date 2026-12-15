@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "generator_numpy": "2.4.4",
+  "source_scale": 10000,
+  "features": 617,
+  "targets_retained": false,
+  "arrays": {
+    "gallery": {
+      "path": "gallery.npy.gz",
+      "shape": [
+        6238,
+        617
+      ],
+      "dtype": "<i2",
+      "compressed_bytes": 6318957,
+      "compressed_sha256": "a0e3962219ce6aa488179a4292991dfe1813a0924d9ad1293f0542e1f3b47dbe",
+      "npy_bytes": 7697820,
+      "npy_sha256": "b9fc4dd58c1a0f7d85af8e7cc4ce22bcbd2a921c7c5a7a63cf73a9508b2850ad",
+      "source_file": "train.data",
+      "source_decompressed_sha256": "aa935cc98ec22ee689aa5b2ddf1fdce074692f7016f0255f0982df133ccbab38",
+      "zero_norm_rows": 0,
+      "integer_accumulation_absolute_bound": 61700000000,
+      "all_source_features_validated": true
+    },
+    "queries": {
+      "path": "queries.npy.gz",
+      "shape": [
+        1559,
+        617
+      ],
+      "dtype": "<i2",
+      "compressed_bytes": 1578302,
+      "compressed_sha256": "155def6f4ebed0a2841ff1d8e936cae78c7e4f3a95935c24b1e2bd901d4a8785",
+      "npy_bytes": 1923934,
+      "npy_sha256": "60e9a0de4af576ce7e974c603647f8dedff6d9ae6946cec280f987813d09a5a5",
+      "source_file": "test.data",
+      "source_decompressed_sha256": "d3409bb424f2bf9a68d0d07d4824b1d776b430d2e49c1207f00502a9e2f2a899",
+      "zero_norm_rows": 0,
+      "integer_accumulation_absolute_bound": 61700000000,
+      "all_source_features_validated": true
+    }
+  },
+  "projections": [
+    {
+      "seed": 2026121501,
+      "path": "projection-2026121501.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2428053,
+      "compressed_sha256": "0ae2ad3eed4efa60e7a9336a2f3a7f08ea058376305b1a28a5e1a1c498d2e0ae",
+      "npy_bytes": 2527360,
+      "npy_sha256": "56d81ee22c64ba447604c9ffc286877946dd5dcb496de701777b5a08a8fab3a2"
+    },
+    {
+      "seed": 2026121502,
+      "path": "projection-2026121502.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2428013,
+      "compressed_sha256": "0d3de4c0ea78ac69dcd8239878607fe593a63aefb2329fbf523491223f6c906c",
+      "npy_bytes": 2527360,
+      "npy_sha256": "ea7b0d57806562782fb97e750bf01be45314cde91750c95ac9527ebfa8b04e14"
+    },
+    {
+      "seed": 2026121503,
+      "path": "projection-2026121503.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2428007,
+      "compressed_sha256": "df5c15ec22fc32dffba7ba2cba567a705cf279e63ba6bc5452ea15292b1fe0ea",
+      "npy_bytes": 2527360,
+      "npy_sha256": "7d36ef5d48b87059f7ffd8529f0f5a81c43fe2a29caeab0b8422fd8b4110fc6e"
+    },
+    {
+      "seed": 2026121504,
+      "path": "projection-2026121504.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2427981,
+      "compressed_sha256": "b8cc39237593137c63938c7163de9b7dfaa0d709d6de174033739b56380c55f3",
+      "npy_bytes": 2527360,
+      "npy_sha256": "30eac936cd482b2f73ebd07d39d02eb6f34f66a5e7aa97ceec8eab1744711ecc"
+    },
+    {
+      "seed": 2026121505,
+      "path": "projection-2026121505.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2427820,
+      "compressed_sha256": "8819889502949cf29808cd184643c328186ac9b154e2b2825d89ed56e699d6b4",
+      "npy_bytes": 2527360,
+      "npy_sha256": "3e4bcabbdcb98a01952bad57b22de22c10669105837852e8b59c1c59e70b4c40"
+    },
+    {
+      "seed": 2026121506,
+      "path": "projection-2026121506.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2428014,
+      "compressed_sha256": "34c29389936e7d04620955fb107927ec5de6c68852f845211d2f5c691b5ae299",
+      "npy_bytes": 2527360,
+      "npy_sha256": "17b7acd427cdd4d6efb2eb2d05d605da210b4ac5b2efa1acb73da749b394d996"
+    },
+    {
+      "seed": 2026121507,
+      "path": "projection-2026121507.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2428022,
+      "compressed_sha256": "286abbfafad8cfdc2c858073ff5ab83ed07ffaa9dd0cfd51affb63a684c3def3",
+      "npy_bytes": 2527360,
+      "npy_sha256": "cd6b9a32832f920b635195d183baec520edcbdc60f3bcadc6772bae88825a4fb"
+    },
+    {
+      "seed": 2026121508,
+      "path": "projection-2026121508.npy.gz",
+      "shape": [
+        617,
+        512
+      ],
+      "dtype": "<f8",
+      "compressed_bytes": 2427898,
+      "compressed_sha256": "7c5bef6a6d05c562307d01722d86c292c6f1f4dc4317c9c4652e3ce514bfe190",
+      "npy_bytes": 2527360,
+      "npy_sha256": "f1113d7234b046265c11de054df339aa9575d306943e29c8c84bb3b6067f3dbc"
+    }
+  ],
+  "source_archive_sha256": "fe2e0d45f1057d112e051d309070992fc178e7f6922cc7b4e8b2bd310303a053",
+  "source_credit": "Cole, R. and Fanty, M. (1991), ISOLET, UCI, DOI10.24432/C51G69, CC BY4.0",
+  "purpose": "Input generation only; no cosine labels or sketch decisions evaluated.",
+  "distinct_pairs": 9725042,
+  "pair_seed_streams": 77800336,
+  "per_arm_pair_seed_threshold_evaluations": 155600672
+}

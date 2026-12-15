@@ -1,0 +1,22 @@
+{
+  "train.data": {
+    "rows": 6238,
+    "column_count_histogram": {
+      "618": 6238
+    },
+    "decimal_places_histogram": {
+      "4": 3848846
+    },
+    "sha256": "aa935cc98ec22ee689aa5b2ddf1fdce074692f7016f0255f0982df133ccbab38"
+  },
+  "test.data": {
+    "rows": 1559,
+    "column_count_histogram": {
+      "618": 1559
+    },
+    "decimal_places_histogram": {
+      "4": 961903
+    },
+    "sha256": "d3409bb424f2bf9a68d0d07d4824b1d776b430d2e49c1207f00502a9e2f2a899"
+  }
+}

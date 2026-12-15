@@ -1,0 +1,34 @@
+{
+  "paper": {
+    "pages": 9,
+    "extracted_lines": 620,
+    "ranges_read": [
+      [
+        1,
+        250
+      ],
+      [
+        251,
+        500
+      ],
+      [
+        501,
+        620
+      ]
+    ],
+    "visual_pages": [
+      1,
+      5,
+      7
+    ],
+    "visual_scope": "title, angular hash/collision equations, sole numbered figure1",
+    "pdf_sha256": "dd3765476e0f14f515d4fd818ec44d38667798b8947c1d5c3a0f795313c8c8ad"
+  },
+  "dataset_metadata_read_to_eof": [
+    "isolet.names",
+    "isolet.info",
+    "Index"
+  ],
+  "numeric_data_scope": "Every row parsed for shape and decimal precision, not an outcome evaluation",
+  "no_scored_results": true
+}

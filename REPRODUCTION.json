@@ -1,0 +1,351 @@
+{
+  "passed": true,
+  "scientific_files": 68,
+  "files": [
+    {
+      "path": "truth.npy.gz",
+      "sha256": "9ad0551752046ee337c774981655dddec4517764375ccb9fdfa69f1c4b8f398c",
+      "bytes": 226530
+    },
+    {
+      "path": "started.json",
+      "sha256": "65ff6938e218cb5e8a9c815d1b88ba032c061de1321a69b45b584240712da35c",
+      "bytes": 788
+    },
+    {
+      "path": "terminal.json",
+      "sha256": "e6d13e4d40a0e3b933d86c71719d47a55d82a56b59c81e65bb5af27db92f901e",
+      "bytes": 547
+    },
+    {
+      "path": "output-manifest.json",
+      "sha256": "231908a9b4ccc159075933313d607cd2feab86d3896d0cd77bb23249a35959b8",
+      "bytes": 1687
+    },
+    {
+      "path": "seed-2026121501/evidence.json",
+      "sha256": "5609a4e3de3dba5541767fdcae6d0f959c7207a19a5b3c4bcb0765c5573750eb",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121501/prefix-counts.npy.gz",
+      "sha256": "09e54785a81b76e7c3c8cfb6894028deb476292e6b814ce899d408cd16b97d0a",
+      "bytes": 41008957
+    },
+    {
+      "path": "seed-2026121501/predictions.npy.gz",
+      "sha256": "4f3b173b3e47fafb91375fc79262f35e2c1f886cf11061edb16ad7e5989a4dd0",
+      "bytes": 2596045
+    },
+    {
+      "path": "seed-2026121501/fallbacks.npy.gz",
+      "sha256": "d62cd9e1b0ef0251d9b5f92a21fa1e9446384f328d26e7c1afacba0c69d656f7",
+      "bytes": 7453906
+    },
+    {
+      "path": "seed-2026121501/adaptive-stopping.npy.gz",
+      "sha256": "a11aa956a90422bf855a87f04c9339c483504c7c49238e82b30818664097dccb",
+      "bytes": 6476234
+    },
+    {
+      "path": "seed-2026121501/gallery-sketches.npy.gz",
+      "sha256": "526b48f9d66984be49837bf2a6f55a72e943a1ef1ed2da0b425688924b09e87f",
+      "bytes": 382316
+    },
+    {
+      "path": "seed-2026121501/query-sketches.npy.gz",
+      "sha256": "d57ee7c83077e5819617420302bd1d51e18e6bd1ee4e20d6208371cb76052585",
+      "bytes": 95278
+    },
+    {
+      "path": "seed-2026121501/queries.jsonl.gz",
+      "sha256": "b94b7187db5b28b92bcfd02f7dfb3bc4f7689cc9e41a8b05ab0deb85e2d32e79",
+      "bytes": 670915
+    },
+    {
+      "path": "seed-2026121502/evidence.json",
+      "sha256": "e593e89e1a0cc9b7c22a6df15752243fccb5dbe48d50b594b70950051d408a40",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121502/prefix-counts.npy.gz",
+      "sha256": "37634670eb1ecd6d8a17722d57958e149cd45b311f9e41932fc913ef1b6cb035",
+      "bytes": 41355791
+    },
+    {
+      "path": "seed-2026121502/predictions.npy.gz",
+      "sha256": "1d6ed3ff0e919d92ef97b2832035f905dc7d8590d34863a4a2dcd70b02589386",
+      "bytes": 2855639
+    },
+    {
+      "path": "seed-2026121502/fallbacks.npy.gz",
+      "sha256": "0d12321901078d66639673a59f6b0564a225e3c76f0df5c4671f1c415c0e1ff5",
+      "bytes": 7682921
+    },
+    {
+      "path": "seed-2026121502/adaptive-stopping.npy.gz",
+      "sha256": "8bc67bee451a6499b2952404fe88d36cf1321f95401b5963ddddfbc479718d1e",
+      "bytes": 6512744
+    },
+    {
+      "path": "seed-2026121502/gallery-sketches.npy.gz",
+      "sha256": "fcd7eddae0dc34a72db97a5622ab934f2569cc2f6b81990d5d5a4c602183af0c",
+      "bytes": 377112
+    },
+    {
+      "path": "seed-2026121502/query-sketches.npy.gz",
+      "sha256": "f541a796792a516d6cc6ae6e424cb573b17dcff385353ea3b7b0d45b590c3b25",
+      "bytes": 93957
+    },
+    {
+      "path": "seed-2026121502/queries.jsonl.gz",
+      "sha256": "23ce2514a34e6cf7676e550dca8d2093658d9e35a5c31047ed09093d07ae6865",
+      "bytes": 676799
+    },
+    {
+      "path": "seed-2026121503/evidence.json",
+      "sha256": "a0ee085ed7891a45b25e3cd4787f7aee6164bd7d938c7b04a3b86d6e2d86a434",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121503/prefix-counts.npy.gz",
+      "sha256": "690a54d84f0a76fb279e1f42032f5f0a189f208d7170715682afdc87e980d63f",
+      "bytes": 40990988
+    },
+    {
+      "path": "seed-2026121503/predictions.npy.gz",
+      "sha256": "fe7ea59d6bd03115fe2d63308497c80deeeb6fb878b3ab8caecb040a7af3fce4",
+      "bytes": 2682218
+    },
+    {
+      "path": "seed-2026121503/fallbacks.npy.gz",
+      "sha256": "6e8f470ca72a2bdae222d3274de58e79820b1ca94bddf035f185739973f9c249",
+      "bytes": 7729997
+    },
+    {
+      "path": "seed-2026121503/adaptive-stopping.npy.gz",
+      "sha256": "6a476cb428894398925edb2ba662d265f720c3220851402b29c19770854bf232",
+      "bytes": 6501768
+    },
+    {
+      "path": "seed-2026121503/gallery-sketches.npy.gz",
+      "sha256": "78ae1af2c1aaced14afcbffe65c1d7cffee256cab93b3e10bbede3853c9d0214",
+      "bytes": 376770
+    },
+    {
+      "path": "seed-2026121503/query-sketches.npy.gz",
+      "sha256": "ab2cba34430b9c910276a70d3504a9212f1eb68e8079d48d55adec88421b3931",
+      "bytes": 93843
+    },
+    {
+      "path": "seed-2026121503/queries.jsonl.gz",
+      "sha256": "01bef461d795b4e99104ad490891d076ab2b48bd2b65382a407f04d17c9a7ecc",
+      "bytes": 675574
+    },
+    {
+      "path": "seed-2026121504/evidence.json",
+      "sha256": "d58ac874f8946925065ea685f8035d89d9eb1b56f09518c4358cf4eb31b18c71",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121504/prefix-counts.npy.gz",
+      "sha256": "9dfd24d4a83773606a205c5d039a8abda52eb6ee8852e8d4c80e5a45be626565",
+      "bytes": 41296330
+    },
+    {
+      "path": "seed-2026121504/predictions.npy.gz",
+      "sha256": "38c184f56eca897fd5fc08c1ca92d5ff0f6e4ebbb5832928a39abcdcf4791d9f",
+      "bytes": 3167722
+    },
+    {
+      "path": "seed-2026121504/fallbacks.npy.gz",
+      "sha256": "387086c66cc2520b152e28ff01ace6c7d420f2256ce7ac2a15591d83f1dddd8a",
+      "bytes": 7764903
+    },
+    {
+      "path": "seed-2026121504/adaptive-stopping.npy.gz",
+      "sha256": "807418c717570bd0e0d30da832fee44575ff2e52dd2f60223e79b522876b94d8",
+      "bytes": 6490550
+    },
+    {
+      "path": "seed-2026121504/gallery-sketches.npy.gz",
+      "sha256": "9ff3e2f5d7a1bfd510281fef8364711ba172f02a59566085e047f8c676a58488",
+      "bytes": 373033
+    },
+    {
+      "path": "seed-2026121504/query-sketches.npy.gz",
+      "sha256": "21e973f8ffcc3b3797ae404f27eb3f55fab65b5449b703c51a4042b05f85d6ab",
+      "bytes": 92911
+    },
+    {
+      "path": "seed-2026121504/queries.jsonl.gz",
+      "sha256": "436b3accbca0104b12b3960af6d9c4f96432e3f3ee59f7a8d0abd61cc7498a92",
+      "bytes": 685462
+    },
+    {
+      "path": "seed-2026121505/evidence.json",
+      "sha256": "c650be09d089e2267061e174a5069ea831dd8b2365de295ecc48ceedbddb0484",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121505/prefix-counts.npy.gz",
+      "sha256": "63d976fdae80b6b57058b0326c2eb9574897eb40453be947ba63cdd19c4f9d57",
+      "bytes": 41108456
+    },
+    {
+      "path": "seed-2026121505/predictions.npy.gz",
+      "sha256": "ed7887e75c95eeeb786284aaf47b3cb00d1ca40f99b525fc877720ad5aa3220f",
+      "bytes": 2835871
+    },
+    {
+      "path": "seed-2026121505/fallbacks.npy.gz",
+      "sha256": "f6df7dd65dc68ed52180c0c821b722fe494fe42450e1c10a080b4246bae6ee97",
+      "bytes": 7461538
+    },
+    {
+      "path": "seed-2026121505/adaptive-stopping.npy.gz",
+      "sha256": "cce61dc36f98b9f717fd7f40234c69975596f8fdb23b14a39f4219b121f29067",
+      "bytes": 6649382
+    },
+    {
+      "path": "seed-2026121505/gallery-sketches.npy.gz",
+      "sha256": "e3ef4f623528b8d61373489348de034266255051116ae3bbc56558e9102d9141",
+      "bytes": 378946
+    },
+    {
+      "path": "seed-2026121505/query-sketches.npy.gz",
+      "sha256": "77939a39c788dd7206aca6a55618a3b26b07162a719fec057bb6c46b478617a4",
+      "bytes": 94350
+    },
+    {
+      "path": "seed-2026121505/queries.jsonl.gz",
+      "sha256": "b0e526fc952a66a00fd629c2b82909fda7468015b441a8dfb243c0494c4ea98e",
+      "bytes": 678368
+    },
+    {
+      "path": "seed-2026121506/evidence.json",
+      "sha256": "abff175906b21088da8f669808ce741a95369d9806b8df38cd8660db51309470",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121506/prefix-counts.npy.gz",
+      "sha256": "b5713d993895fa8e99ed135d8cf0dacd820f74fa03edde7b3108dccd5db4544f",
+      "bytes": 41857221
+    },
+    {
+      "path": "seed-2026121506/predictions.npy.gz",
+      "sha256": "36a5457457aa1b90f87c87607a1240f131d68f98730ea2fd397a698f47c5c6c5",
+      "bytes": 3482315
+    },
+    {
+      "path": "seed-2026121506/fallbacks.npy.gz",
+      "sha256": "79dffd540360c1112e85f6a8f42094df1c39a9e278179dd0cbc328611600813a",
+      "bytes": 7760793
+    },
+    {
+      "path": "seed-2026121506/adaptive-stopping.npy.gz",
+      "sha256": "c81c60a4410c567ab98fee106bad0d49e4f7a100046a66e2f60a4cc1b2c14479",
+      "bytes": 6502569
+    },
+    {
+      "path": "seed-2026121506/gallery-sketches.npy.gz",
+      "sha256": "6c31bc56842a3d8f18f65fc39ef596143a2eebe598e27c9402960e8976b4d657",
+      "bytes": 371696
+    },
+    {
+      "path": "seed-2026121506/query-sketches.npy.gz",
+      "sha256": "a88f3c64396a24d4f2201b3c7e0db4298ab9062ea352598ec13e04147574882c",
+      "bytes": 92646
+    },
+    {
+      "path": "seed-2026121506/queries.jsonl.gz",
+      "sha256": "3e45c6d51a60219ac6c41384cb204f526cbb0e7a895a4a65fa66b1d437c9b352",
+      "bytes": 690301
+    },
+    {
+      "path": "seed-2026121507/evidence.json",
+      "sha256": "46753bd5cd9ac4377e16bcdc8401a9a1422e513d82b3b3060e0c4ddeaf950eaa",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121507/prefix-counts.npy.gz",
+      "sha256": "d044e1f333dab5db9033e0f340ae78bdd12b40297d53b3fbce20c982d431e8e9",
+      "bytes": 40255311
+    },
+    {
+      "path": "seed-2026121507/predictions.npy.gz",
+      "sha256": "beb97cb6096705c95cf06d17ab6aa49564bcfa1e9266d88ecfba64ecff4c9890",
+      "bytes": 3941033
+    },
+    {
+      "path": "seed-2026121507/fallbacks.npy.gz",
+      "sha256": "23e0e41c3c35dde20d47ee6d6dda1d861cf2618887801eaa11dde7c0de48c399",
+      "bytes": 7044397
+    },
+    {
+      "path": "seed-2026121507/adaptive-stopping.npy.gz",
+      "sha256": "4cebdf715ea493355ee665a4588b1cfeab34b08df071b4460bec5f649ba82bfe",
+      "bytes": 5201060
+    },
+    {
+      "path": "seed-2026121507/gallery-sketches.npy.gz",
+      "sha256": "6d3e2193fbdacd0dfa03ae4f22ae88effb7b63e30eb72e17256c9c37d9f18148",
+      "bytes": 376751
+    },
+    {
+      "path": "seed-2026121507/query-sketches.npy.gz",
+      "sha256": "80b6c1e3f28fa84b11ef474020bc0969fe1c750d223540de837cdaea495dcc76",
+      "bytes": 93770
+    },
+    {
+      "path": "seed-2026121507/queries.jsonl.gz",
+      "sha256": "ae1231fad3ec89cc8719f8cbdd340e117e20cc52efd08387ca92b0ad7f10be4a",
+      "bytes": 674332
+    },
+    {
+      "path": "seed-2026121508/evidence.json",
+      "sha256": "eeb29b10938608828245f0a6a6e04e7b4e7fdfd7b7e428e73ca2bd6b4673047b",
+      "bytes": 3720
+    },
+    {
+      "path": "seed-2026121508/prefix-counts.npy.gz",
+      "sha256": "d595874592bbcc2a747b8cb78321b12ceddefd65f33949adb16a2261e81ace11",
+      "bytes": 41425745
+    },
+    {
+      "path": "seed-2026121508/predictions.npy.gz",
+      "sha256": "46de7b1b0901a5ce0d990915d548f0b8ea0fa9dc9315c3d1da5420d565299c54",
+      "bytes": 2774198
+    },
+    {
+      "path": "seed-2026121508/fallbacks.npy.gz",
+      "sha256": "1ed0b147b151c7cb75408b95166d65523f871c0f4b5759becce559b919d27db1",
+      "bytes": 7534986
+    },
+    {
+      "path": "seed-2026121508/adaptive-stopping.npy.gz",
+      "sha256": "96c2402f5a77e355d343b515e8300e6aa1f208f07b13bd85ee260fc020023c24",
+      "bytes": 6674576
+    },
+    {
+      "path": "seed-2026121508/gallery-sketches.npy.gz",
+      "sha256": "162c83f9ba99392e29750f2d0506d6546b6c1a3122ab5606ee9390cf902a1b82",
+      "bytes": 375913
+    },
+    {
+      "path": "seed-2026121508/query-sketches.npy.gz",
+      "sha256": "8ba25db957f1a5b599f28b83006d341ead2e4ed962fcf4b598c5df2f6999e848",
+      "bytes": 93562
+    },
+    {
+      "path": "seed-2026121508/queries.jsonl.gz",
+      "sha256": "2f47b1a15ed24c5ef2c54ce109dc43489f0b06e9b47a6ce91410436dd203d686",
+      "bytes": 677112
+    }
+  ],
+  "excluded": [
+    "runtime.json",
+    "per-seed runtime.json",
+    "independent checker receipts with reduction-specific exception counts"
+  ]
+}

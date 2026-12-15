@@ -1,0 +1,932 @@
+{
+  "complete": true,
+  "source_receipts": [
+    {
+      "seed": 2026121501,
+      "evidence_sha256": "5609a4e3de3dba5541767fdcae6d0f959c7207a19a5b3c4bcb0765c5573750eb"
+    },
+    {
+      "seed": 2026121502,
+      "evidence_sha256": "e593e89e1a0cc9b7c22a6df15752243fccb5dbe48d50b594b70950051d408a40"
+    },
+    {
+      "seed": 2026121503,
+      "evidence_sha256": "a0ee085ed7891a45b25e3cd4787f7aee6164bd7d938c7b04a3b86d6e2d86a434"
+    },
+    {
+      "seed": 2026121504,
+      "evidence_sha256": "d58ac874f8946925065ea685f8035d89d9eb1b56f09518c4358cf4eb31b18c71"
+    },
+    {
+      "seed": 2026121505,
+      "evidence_sha256": "c650be09d089e2267061e174a5069ea831dd8b2365de295ecc48ceedbddb0484"
+    },
+    {
+      "seed": 2026121506,
+      "evidence_sha256": "abff175906b21088da8f669808ce741a95369d9806b8df38cd8660db51309470"
+    },
+    {
+      "seed": 2026121507,
+      "evidence_sha256": "46753bd5cd9ac4377e16bcdc8401a9a1422e513d82b3b3060e0c4ddeaf950eaa"
+    },
+    {
+      "seed": 2026121508,
+      "evidence_sha256": "eeb29b10938608828245f0a6a6e04e7b4e7fdfd7b7e428e73ca2bd6b4673047b"
+    }
+  ],
+  "queries": 1559,
+  "gallery": 6238,
+  "distinct_pairs": 9725042,
+  "seeds": 8,
+  "thresholds": 2,
+  "pair_seed_threshold_evaluations_per_arm": 155600672,
+  "arms": [
+    {
+      "threshold": "cos_4_5",
+      "arm": "exact",
+      "tp": 2602832,
+      "tn": 75197504,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 0,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 77800336,
+      "exact_scalar_products": 48002807312,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "mean_examined_bits": 0.0,
+      "fallback_fraction": null,
+      "bit_quantiles": null,
+      "stop_histogram": null,
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "point_64",
+      "tp": 1533779,
+      "tn": 70468917,
+      "fp": 4728587,
+      "fn": 1069053,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 4979221504,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 0.24492005098392525,
+      "recall": 0.5892731455583764,
+      "specificity": 0.9371177665684223,
+      "balanced_accuracy": 0.7631954560633993,
+      "mean_examined_bits": 64.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 64,
+        "0.5": 64,
+        "0.75": 64,
+        "0.9": 64,
+        "0.95": 64,
+        "0.99": 64
+      },
+      "stop_histogram": {
+        "64": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "point_128",
+      "tp": 1696588,
+      "tn": 72298798,
+      "fp": 2898706,
+      "fn": 906244,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 9958443008,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 0.36920118712752653,
+      "recall": 0.6518238595499056,
+      "specificity": 0.9614520981973018,
+      "balanced_accuracy": 0.8066379788736038,
+      "mean_examined_bits": 128.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 128,
+        "0.5": 128,
+        "0.75": 128,
+        "0.9": 128,
+        "0.95": 128,
+        "0.99": 128
+      },
+      "stop_histogram": {
+        "128": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "point_256",
+      "tp": 1785255,
+      "tn": 73731284,
+      "fp": 1466220,
+      "fn": 817577,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 19916886016,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 0.5490600419809472,
+      "recall": 0.6858894465720415,
+      "specificity": 0.9805017464409457,
+      "balanced_accuracy": 0.8331955965064937,
+      "mean_examined_bits": 256.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 256,
+        "0.5": 256,
+        "0.75": 256,
+        "0.9": 256,
+        "0.95": 256,
+        "0.99": 256
+      },
+      "stop_histogram": {
+        "256": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "point_512",
+      "tp": 1920346,
+      "tn": 74347665,
+      "fp": 849839,
+      "fn": 682486,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 39833772032,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 0.6932194059241531,
+      "recall": 0.7377909907362442,
+      "specificity": 0.9886985743569361,
+      "balanced_accuracy": 0.8632447825465901,
+      "mean_examined_bits": 512.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 512,
+        "0.5": 512,
+        "0.75": 512,
+        "0.9": 512,
+        "0.95": 512,
+        "0.99": 512
+      },
+      "stop_histogram": {
+        "512": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "fixed_confidence_64",
+      "tp": 2602574,
+      "tn": 75197503,
+      "fp": 1,
+      "fn": 258,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 4979221504,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 64789175,
+      "exact_scalar_products": 39974920975,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 0.9999996157651556,
+      "recall": 0.9999008771983747,
+      "specificity": 0.9999999867016862,
+      "balanced_accuracy": 0.9999504319500305,
+      "mean_examined_bits": 64.0,
+      "fallback_fraction": 0.8327621489963745,
+      "bit_quantiles": {
+        "0.25": 64,
+        "0.5": 64,
+        "0.75": 64,
+        "0.9": 64,
+        "0.95": 64,
+        "0.99": 64
+      },
+      "stop_histogram": {
+        "64": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 15,
+        "rejected_without_fallback": 13011146,
+        "undecided_at_final_budget": 64789175
+      }
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "fixed_confidence_128",
+      "tp": 2602710,
+      "tn": 75197503,
+      "fp": 1,
+      "fn": 122,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 9958443008,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 50372834,
+      "exact_scalar_products": 31080038578,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 0.9999996157852332,
+      "recall": 0.999953127977526,
+      "specificity": 0.9999999867016862,
+      "balanced_accuracy": 0.9999765573396061,
+      "mean_examined_bits": 128.0,
+      "fallback_fraction": 0.6474629364068556,
+      "bit_quantiles": {
+        "0.25": 128,
+        "0.5": 128,
+        "0.75": 128,
+        "0.9": 128,
+        "0.95": 128,
+        "0.99": 128
+      },
+      "stop_histogram": {
+        "128": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 355,
+        "rejected_without_fallback": 27427147,
+        "undecided_at_final_budget": 50372834
+      }
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "fixed_confidence_256",
+      "tp": 2602768,
+      "tn": 75197502,
+      "fp": 2,
+      "fn": 64,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 19916886016,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 33601991,
+      "exact_scalar_products": 20732428447,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 0.9999992315878852,
+      "recall": 0.9999754113980465,
+      "specificity": 0.9999999734033725,
+      "balanced_accuracy": 0.9999876924007095,
+      "mean_examined_bits": 256.0,
+      "fallback_fraction": 0.4319003326669438,
+      "bit_quantiles": {
+        "0.25": 256,
+        "0.5": 256,
+        "0.75": 256,
+        "0.9": 256,
+        "0.95": 256,
+        "0.99": 256
+      },
+      "stop_histogram": {
+        "256": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 4388,
+        "rejected_without_fallback": 44193957,
+        "undecided_at_final_budget": 33601991
+      }
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "fixed_confidence_512",
+      "tp": 2602739,
+      "tn": 75197504,
+      "fp": 0,
+      "fn": 93,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 39833772032,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 20372029,
+      "exact_scalar_products": 12569541893,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 1.0,
+      "recall": 0.9999642696877862,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.9999821348438931,
+      "mean_examined_bits": 512.0,
+      "fallback_fraction": 0.261850141624067,
+      "bit_quantiles": {
+        "0.25": 512,
+        "0.5": 512,
+        "0.75": 512,
+        "0.9": 512,
+        "0.95": 512,
+        "0.99": 512
+      },
+      "stop_histogram": {
+        "512": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 37801,
+        "rejected_without_fallback": 57390506,
+        "undecided_at_final_budget": 20372029
+      }
+    },
+    {
+      "threshold": "cos_4_5",
+      "arm": "adaptive_confidence",
+      "tp": 2602707,
+      "tn": 75197504,
+      "fp": 0,
+      "fn": 125,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 26941838784,
+      "xor_bytes_executed": 3367729848,
+      "exact_comparisons": 24301119,
+      "exact_scalar_products": 14993790423,
+      "positive_pairs": 2602832,
+      "negative_pairs": 75197504,
+      "precision": 1.0,
+      "recall": 0.9999519753868095,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.9999759876934047,
+      "mean_examined_bits": 346.2946327635397,
+      "fallback_fraction": 0.31235236567615854,
+      "bit_quantiles": {
+        "0.25": 128,
+        "0.5": 512,
+        "0.75": 512,
+        "0.9": 512,
+        "0.95": 512,
+        "0.99": 512
+      },
+      "stop_histogram": {
+        "32": 1423254,
+        "64": 8554302,
+        "128": 10279365,
+        "256": 17301437,
+        "512": 40241978
+      },
+      "stages": [
+        {
+          "active": 77800336,
+          "accepted": 0,
+          "rejected": 1423254,
+          "bits": 32
+        },
+        {
+          "active": 76377082,
+          "accepted": 0,
+          "rejected": 8554302,
+          "bits": 64
+        },
+        {
+          "active": 67822780,
+          "accepted": 40,
+          "rejected": 10279325,
+          "bits": 128
+        },
+        {
+          "active": 57543415,
+          "accepted": 688,
+          "rejected": 17300749,
+          "bits": 256
+        },
+        {
+          "active": 40241978,
+          "accepted": 11155,
+          "rejected": 15929704,
+          "bits": 512
+        }
+      ],
+      "resolution_counts": {
+        "accepted_without_fallback": 11883,
+        "rejected_without_fallback": 53487334,
+        "undecided_at_final_budget": 24301119
+      }
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "exact",
+      "tp": 43112,
+      "tn": 77757224,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 0,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 77800336,
+      "exact_scalar_products": 48002807312,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "mean_examined_bits": 0.0,
+      "fallback_fraction": null,
+      "bit_quantiles": null,
+      "stop_histogram": null,
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "point_64",
+      "tp": 23431,
+      "tn": 76849015,
+      "fp": 908209,
+      "fn": 19681,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 4979221504,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 0.025150272637499464,
+      "recall": 0.5434913713119317,
+      "specificity": 0.9883199405369718,
+      "balanced_accuracy": 0.7659056559244517,
+      "mean_examined_bits": 64.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 64,
+        "0.5": 64,
+        "0.75": 64,
+        "0.9": 64,
+        "0.95": 64,
+        "0.99": 64
+      },
+      "stop_histogram": {
+        "64": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "point_128",
+      "tp": 24344,
+      "tn": 77414849,
+      "fp": 342375,
+      "fn": 18768,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 9958443008,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 0.06638325257213289,
+      "recall": 0.5646687697160884,
+      "specificity": 0.9955968721311347,
+      "balanced_accuracy": 0.7801328209236116,
+      "mean_examined_bits": 128.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 128,
+        "0.5": 128,
+        "0.75": 128,
+        "0.9": 128,
+        "0.95": 128,
+        "0.99": 128
+      },
+      "stop_histogram": {
+        "128": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "point_256",
+      "tp": 24768,
+      "tn": 77641621,
+      "fp": 115603,
+      "fn": 18344,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 19916886016,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 0.17644670195410733,
+      "recall": 0.5745036184820932,
+      "specificity": 0.9985132828301586,
+      "balanced_accuracy": 0.786508450656126,
+      "mean_examined_bits": 256.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 256,
+        "0.5": 256,
+        "0.75": 256,
+        "0.9": 256,
+        "0.95": 256,
+        "0.99": 256
+      },
+      "stop_histogram": {
+        "256": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "point_512",
+      "tp": 27852,
+      "tn": 77697448,
+      "fp": 59776,
+      "fn": 15260,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 39833772032,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 0,
+      "exact_scalar_products": 0,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 0.3178436116309855,
+      "recall": 0.6460382260159584,
+      "specificity": 0.9992312482760444,
+      "balanced_accuracy": 0.8226347371460014,
+      "mean_examined_bits": 512.0,
+      "fallback_fraction": null,
+      "bit_quantiles": {
+        "0.25": 512,
+        "0.5": 512,
+        "0.75": 512,
+        "0.9": 512,
+        "0.95": 512,
+        "0.99": 512
+      },
+      "stop_histogram": {
+        "512": 77800336
+      },
+      "stages": null,
+      "resolution_counts": null
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "fixed_confidence_64",
+      "tp": 43112,
+      "tn": 77757224,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 4979221504,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 46948895,
+      "exact_scalar_products": 28967468215,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "mean_examined_bits": 64.0,
+      "fallback_fraction": 0.6034536277581115,
+      "bit_quantiles": {
+        "0.25": 64,
+        "0.5": 64,
+        "0.75": 64,
+        "0.9": 64,
+        "0.95": 64,
+        "0.99": 64
+      },
+      "stop_histogram": {
+        "64": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 0,
+        "rejected_without_fallback": 30851441,
+        "undecided_at_final_budget": 46948895
+      }
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "fixed_confidence_128",
+      "tp": 43112,
+      "tn": 77757224,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 9958443008,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 25430840,
+      "exact_scalar_products": 15690828280,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "mean_examined_bits": 128.0,
+      "fallback_fraction": 0.3268731384399162,
+      "bit_quantiles": {
+        "0.25": 128,
+        "0.5": 128,
+        "0.75": 128,
+        "0.9": 128,
+        "0.95": 128,
+        "0.99": 128
+      },
+      "stop_histogram": {
+        "128": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 0,
+        "rejected_without_fallback": 52369496,
+        "undecided_at_final_budget": 25430840
+      }
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "fixed_confidence_256",
+      "tp": 43112,
+      "tn": 77757224,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 19916886016,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 10371696,
+      "exact_scalar_products": 6399336432,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "mean_examined_bits": 256.0,
+      "fallback_fraction": 0.13331171217563895,
+      "bit_quantiles": {
+        "0.25": 256,
+        "0.5": 256,
+        "0.75": 256,
+        "0.9": 256,
+        "0.95": 256,
+        "0.99": 256
+      },
+      "stop_histogram": {
+        "256": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 0,
+        "rejected_without_fallback": 67428640,
+        "undecided_at_final_budget": 10371696
+      }
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "fixed_confidence_512",
+      "tp": 43112,
+      "tn": 77757224,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 39833772032,
+      "xor_bytes_executed": 0,
+      "exact_comparisons": 4231513,
+      "exact_scalar_products": 2610843521,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "mean_examined_bits": 512.0,
+      "fallback_fraction": 0.054389392354295234,
+      "bit_quantiles": {
+        "0.25": 512,
+        "0.5": 512,
+        "0.75": 512,
+        "0.9": 512,
+        "0.95": 512,
+        "0.99": 512
+      },
+      "stop_histogram": {
+        "512": 77800336
+      },
+      "stages": null,
+      "resolution_counts": {
+        "accepted_without_fallback": 2,
+        "rejected_without_fallback": 73568821,
+        "undecided_at_final_budget": 4231513
+      }
+    },
+    {
+      "threshold": "cos_9_10",
+      "arm": "adaptive_confidence",
+      "tp": 43112,
+      "tn": 77757224,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "valid_pairs": 77800336,
+      "examined_bits": 16617519968,
+      "xor_bytes_executed": 2077189996,
+      "exact_comparisons": 5748422,
+      "exact_scalar_products": 3546776374,
+      "positive_pairs": 43112,
+      "negative_pairs": 77757224,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "mean_examined_bits": 213.5918791918842,
+      "fallback_fraction": 0.07388685313646974,
+      "bit_quantiles": {
+        "0.25": 64,
+        "0.5": 128,
+        "0.75": 256,
+        "0.9": 512,
+        "0.95": 512,
+        "0.99": 512
+      },
+      "stop_histogram": {
+        "32": 4994139,
+        "64": 16270160,
+        "128": 22156214,
+        "256": 19617373,
+        "512": 14762450
+      },
+      "stages": [
+        {
+          "active": 77800336,
+          "accepted": 0,
+          "rejected": 4994139,
+          "bits": 32
+        },
+        {
+          "active": 72806197,
+          "accepted": 0,
+          "rejected": 16270160,
+          "bits": 64
+        },
+        {
+          "active": 56536037,
+          "accepted": 0,
+          "rejected": 22156214,
+          "bits": 128
+        },
+        {
+          "active": 34379823,
+          "accepted": 0,
+          "rejected": 19617373,
+          "bits": 256
+        },
+        {
+          "active": 14762450,
+          "accepted": 0,
+          "rejected": 9014028,
+          "bits": 512
+        }
+      ],
+      "resolution_counts": {
+        "accepted_without_fallback": 0,
+        "rejected_without_fallback": 72051914,
+        "undecided_at_final_budget": 5748422
+      }
+    }
+  ],
+  "primary_paired_comparisons": [
+    {
+      "threshold": "cos_4_5",
+      "candidate": "adaptive_confidence",
+      "comparator": "fixed_confidence_512",
+      "metrics": {
+        "examined_bits": {
+          "mean_difference_per_pair": -165.70536723646026,
+          "descriptive_percentile_interval_95": [
+            -181.46522203194598,
+            -145.04611168774386
+          ],
+          "undefined_replicates": 0,
+          "degenerate": false
+        },
+        "exact_comparisons": {
+          "mean_difference_per_pair": 0.050502224052091496,
+          "descriptive_percentile_interval_95": [
+            0.0478550571426838,
+            0.053331479185385514
+          ],
+          "undefined_replicates": 0,
+          "degenerate": false
+        },
+        "fp": {
+          "mean_difference_per_pair": 0.0,
+          "descriptive_percentile_interval_95": [
+            0.0,
+            0.0
+          ],
+          "undefined_replicates": 0,
+          "degenerate": true
+        },
+        "fn": {
+          "mean_difference_per_pair": 4.1130927763602457e-07,
+          "descriptive_percentile_interval_95": [
+            -2.3399641873011963e-06,
+            3.0083417634597327e-06
+          ],
+          "undefined_replicates": 0,
+          "degenerate": false
+        }
+      }
+    },
+    {
+      "threshold": "cos_9_10",
+      "candidate": "adaptive_confidence",
+      "comparator": "fixed_confidence_512",
+      "metrics": {
+        "examined_bits": {
+          "mean_difference_per_pair": -298.40812080811577,
+          "descriptive_percentile_interval_95": [
+            -315.03523138511895,
+            -278.1986187514666
+          ],
+          "undefined_replicates": 0,
+          "degenerate": false
+        },
+        "exact_comparisons": {
+          "mean_difference_per_pair": 0.019497460782174514,
+          "descriptive_percentile_interval_95": [
+            0.017366020115902842,
+            0.021769060226166634
+          ],
+          "undefined_replicates": 0,
+          "degenerate": false
+        },
+        "fp": {
+          "mean_difference_per_pair": 0.0,
+          "descriptive_percentile_interval_95": [
+            0.0,
+            0.0
+          ],
+          "undefined_replicates": 0,
+          "degenerate": true
+        },
+        "fn": {
+          "mean_difference_per_pair": 0.0,
+          "descriptive_percentile_interval_95": [
+            0.0,
+            0.0
+          ],
+          "undefined_replicates": 0,
+          "degenerate": true
+        }
+      }
+    }
+  ],
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 314159,
+    "resampling": "Query and seed indices independently with replacement, gallery held fixed. Thresholds analyzed separately; common paired rows retained.",
+    "scope": "Descriptive corpus uncertainty; shared projection and gallery dependencies remain. Not field-risk confidence, independent-pair inference, or a latency benchmark."
+  },
+  "cost_scope": "Per-arm examined bits are logical isolated budgets. Adaptive XOR bytes and fresh exact scalar products are actual defined kernel counts. Fixed controls physically share a complete512-bit stream across both thresholds and budgets; those physical totals are in run evidence. Projection preprocessing is separate."
+}

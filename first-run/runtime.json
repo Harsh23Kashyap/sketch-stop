@@ -1,0 +1,13 @@
+{
+  "python": "3.14.7",
+  "numpy": "2.4.4",
+  "machine": "arm64",
+  "elapsed_seconds": 754.527001333,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "shared_norm_preprocessing_scalar_products": 4810749,
+  "scope": "Descriptive occupied-laptop run. No latency improvement claim."
+}

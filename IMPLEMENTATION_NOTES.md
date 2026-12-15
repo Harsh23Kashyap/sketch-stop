@@ -1,0 +1,7 @@
+# Implementation review
+
+The runner calculates exact reference labels separately. The adaptive kernel receives features and sketches, never those reference labels. It indexes only active pairs at each additional sketch stage and computes fresh selected dot products for unresolved pairs. Counters record actual XOR bytes and exact scalar products; examined bits are a separate logical method budget. Fixed controls share one physical 512-bit stream across budgets and thresholds, explicitly recorded outside their per-arm counters. These units are not measured latency or interchangeable costs.
+
+Projection signs refer to exact sums of the frozen binary64 coefficients. Floating reductions use a conservative outward-rounded gamma(2d) bound; ambiguous signs are evaluated as integer-lifted binary rationals. Feature bounds prevent integer accumulation overflow. The independent checker uses feature-wise outer products for cosine, a separate floating reduction with exact exceptions for signs, and unpacked bit cumulative sums for prefixes. It shares the Python/NumPy runtime and is not an independent mathematical proof or hardware counter.
+
+The boundary fixtures are authored implementation diagnostics. Their deliberate non-Gaussian matrices are excluded from scientific inference and from the frozen ISOLET corpus. Run implementation diagnostics before the first corpus run; retain any failures rather than replacing receipts. No corpus outcome has been examined during preparation.

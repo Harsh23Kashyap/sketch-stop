@@ -1,0 +1,1 @@
+{"passed": true, "arm_threshold_totals_checked": 20, "paired_bootstrap_metrics_reconstructed": 8, "bootstrap_replicates_each": 2000, "scope": "Independent weighted-bootstrap orchestration and totals; shared NumPy runtime."}

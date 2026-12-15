@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "queries": 1559,
+  "gallery": 6238,
+  "features": 617,
+  "distinct_pairs": 9725042,
+  "seeds": 8,
+  "thresholds": 2,
+  "arms": [
+    "exact",
+    "point_64",
+    "point_128",
+    "point_256",
+    "point_512",
+    "fixed_confidence_64",
+    "fixed_confidence_128",
+    "fixed_confidence_256",
+    "fixed_confidence_512",
+    "adaptive_confidence"
+  ],
+  "pair_seed_threshold_evaluations_per_arm": 155600672,
+  "invalid_pairs": 0,
+  "input_freeze_sha256": "b6cfa43dc16a4dbcbd8f3ccfac8d19a963a77b17e4473ba98ffd875b015b6a4d"
+}

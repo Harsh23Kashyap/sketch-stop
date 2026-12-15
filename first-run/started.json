@@ -1,0 +1,40 @@
+{
+  "input_freeze_sha256": "b6cfa43dc16a4dbcbd8f3ccfac8d19a963a77b17e4473ba98ffd875b015b6a4d",
+  "arms": [
+    "exact",
+    "point_64",
+    "point_128",
+    "point_256",
+    "point_512",
+    "fixed_confidence_64",
+    "fixed_confidence_128",
+    "fixed_confidence_256",
+    "fixed_confidence_512",
+    "adaptive_confidence"
+  ],
+  "thresholds": [
+    {
+      "id": "cos_4_5",
+      "numerator": 4,
+      "denominator": 5
+    },
+    {
+      "id": "cos_9_10",
+      "numerator": 9,
+      "denominator": 10
+    }
+  ],
+  "queries": 1559,
+  "gallery": 6238,
+  "seeds": [
+    2026121501,
+    2026121502,
+    2026121503,
+    2026121504,
+    2026121505,
+    2026121506,
+    2026121507,
+    2026121508
+  ],
+  "reference_scope": "Exact as-provided feature cosine, not target-letter recognition."
+}

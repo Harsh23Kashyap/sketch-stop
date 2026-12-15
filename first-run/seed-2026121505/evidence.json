@@ -1,0 +1,113 @@
+{
+  "seed": 2026121505,
+  "files": {
+    "prefix-counts": {
+      "path": "prefix-counts.npy.gz",
+      "shape": [
+        5,
+        1559,
+        6238
+      ],
+      "dtype": "<u2",
+      "npy_sha256": "6abde873bfcb154bc1cceb726f7d9de526becfd71914eb67c8ca5fde088a51ad",
+      "compressed_sha256": "63d976fdae80b6b57058b0326c2eb9574897eb40453be947ba63cdd19c4f9d57",
+      "npy_bytes": 97250548,
+      "compressed_bytes": 41108456
+    },
+    "predictions": {
+      "path": "predictions.npy.gz",
+      "shape": [
+        10,
+        2,
+        1559,
+        780
+      ],
+      "dtype": "|u1",
+      "npy_sha256": "ab57f44579aa8b946035a4df58475ef3243c8a963d7a684aaddc51614b985ed5",
+      "compressed_sha256": "ed7887e75c95eeeb786284aaf47b3cb00d1ca40f99b525fc877720ad5aa3220f",
+      "npy_bytes": 24320528,
+      "compressed_bytes": 2835871
+    },
+    "fallbacks": {
+      "path": "fallbacks.npy.gz",
+      "shape": [
+        5,
+        2,
+        1559,
+        780
+      ],
+      "dtype": "|u1",
+      "npy_sha256": "00ee8b87932020a0f7242b5eff516de8b2660a197fa28a8630e4907fca0b5e24",
+      "compressed_sha256": "f6df7dd65dc68ed52180c0c821b722fe494fe42450e1c10a080b4246bae6ee97",
+      "npy_bytes": 12160328,
+      "compressed_bytes": 7461538
+    },
+    "adaptive-stopping": {
+      "path": "adaptive-stopping.npy.gz",
+      "shape": [
+        2,
+        1559,
+        6238
+      ],
+      "dtype": "<u2",
+      "npy_sha256": "adbd92be69c7359e63e15febe5198e2f2d6a95163143c11291ddc7e9d6ab8d81",
+      "compressed_sha256": "cce61dc36f98b9f717fd7f40234c69975596f8fdb23b14a39f4219b121f29067",
+      "npy_bytes": 38900296,
+      "compressed_bytes": 6649382
+    },
+    "gallery-sketches": {
+      "path": "gallery-sketches.npy.gz",
+      "shape": [
+        6238,
+        64
+      ],
+      "dtype": "|u1",
+      "npy_sha256": "2d7273cb24dc749b7bc532d0263656a481047969871afe14d712ccfa55268cea",
+      "compressed_sha256": "e3ef4f623528b8d61373489348de034266255051116ae3bbc56558e9102d9141",
+      "npy_bytes": 399360,
+      "compressed_bytes": 378946
+    },
+    "query-sketches": {
+      "path": "query-sketches.npy.gz",
+      "shape": [
+        1559,
+        64
+      ],
+      "dtype": "|u1",
+      "npy_sha256": "18efb2ac20b7a723029ba2ce634d36548d93fe4c5f574a585aba000dd1412fe7",
+      "compressed_sha256": "77939a39c788dd7206aca6a55618a3b26b07162a719fec057bb6c46b478617a4",
+      "npy_bytes": 99904,
+      "compressed_bytes": 94350
+    },
+    "queries": {
+      "path": "queries.jsonl.gz",
+      "decompressed_sha256": "e48513bae9e23c7cda60c564e7d7a55496071637cac57b4e75d29dae56c67ab6",
+      "records": 31180
+    }
+  },
+  "projection": {
+    "gallery": {
+      "vectors": 6238,
+      "dimensions": 617,
+      "bits_per_vector": 512,
+      "projection_scalar_products": 1970609152,
+      "ambiguous_signs_evaluated_exactly": 0,
+      "roundoff_bound": "gamma(2d)*L1(x)*max_abs_column, outward-rounded; exact binary-rational exceptions"
+    },
+    "queries": {
+      "vectors": 1559,
+      "dimensions": 617,
+      "bits_per_vector": 512,
+      "projection_scalar_products": 492494336,
+      "ambiguous_signs_evaluated_exactly": 0,
+      "roundoff_bound": "gamma(2d)*L1(x)*max_abs_column, outward-rounded; exact binary-rational exceptions"
+    }
+  },
+  "shared_fixed_prefix_xor_bytes_executed": 622402688,
+  "shared_fixed_prefix_bits_executed": 4979221504,
+  "sharing_scope": "One complete512-bit stream per pair is shared by all fixed diagnostics, confidence controls and both thresholds. Adaptive XOR is separately executed for each threshold. Per-arm examined_bits are the isolated method prefix budget, not total campaign traffic.",
+  "queries": 1559,
+  "gallery": 6238,
+  "distinct_pairs": 9725042,
+  "query_records": 31180
+}

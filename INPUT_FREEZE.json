@@ -1,0 +1,25 @@
+{
+  "protocol_commit_before_generation": "efdcb63",
+  "generator_commit_before_generation": "9e62e60",
+  "validator_commit": "0038cb7",
+  "no_scored_outcomes": true,
+  "files": {
+    "INPUT_VALIDATION.json": "5d7738842c791afc78027f27b33f40ce5f58f6620157c2e43284d534607c7d68",
+    "PROTOCOL.json": "d77669dde8bb0a0b75a9d0e4785e902ce4ba0d5eb6cb5d9977422a94481d14c6",
+    "PROTOCOL.md": "7d580cdada3771865d64ee07f7bb32d5e906593f07a41ad2b1e12c1d29575f8f",
+    "inputs/gallery.npy.gz": "a0e3962219ce6aa488179a4292991dfe1813a0924d9ad1293f0542e1f3b47dbe",
+    "inputs/manifest.json": "f8a1896447d8ee90a5c6ce418b7211b90e787cde8b93d7f7241a490bcfc6639a",
+    "inputs/projection-2026121501.npy.gz": "0ae2ad3eed4efa60e7a9336a2f3a7f08ea058376305b1a28a5e1a1c498d2e0ae",
+    "inputs/projection-2026121502.npy.gz": "0d3de4c0ea78ac69dcd8239878607fe593a63aefb2329fbf523491223f6c906c",
+    "inputs/projection-2026121503.npy.gz": "df5c15ec22fc32dffba7ba2cba567a705cf279e63ba6bc5452ea15292b1fe0ea",
+    "inputs/projection-2026121504.npy.gz": "b8cc39237593137c63938c7163de9b7dfaa0d709d6de174033739b56380c55f3",
+    "inputs/projection-2026121505.npy.gz": "8819889502949cf29808cd184643c328186ac9b154e2b2825d89ed56e699d6b4",
+    "inputs/projection-2026121506.npy.gz": "34c29389936e7d04620955fb107927ec5de6c68852f845211d2f5c691b5ae299",
+    "inputs/projection-2026121507.npy.gz": "286abbfafad8cfdc2c858073ff5ab83ed07ffaa9dd0cfd51affb63a684c3def3",
+    "inputs/projection-2026121508.npy.gz": "7c5bef6a6d05c562307d01722d86c292c6f1f4dc4317c9c4652e3ce514bfe190",
+    "inputs/queries.npy.gz": "155def6f4ebed0a2841ff1d8e936cae78c7e4f3a95935c24b1e2bd901d4a8785",
+    "prepare_inputs.py": "5343e1475aa5b6b7e2eb154f0d807cc3b03118bce1db232920af355d212eb257",
+    "requirements.txt": "e5f223cf307a68a2b0f25aba3e415f62caa06e2fdd7cf008f901af18dd6e31aa",
+    "validate_inputs.py": "4f22f689abb6a6ec863030efde4f79ee593520aa9737fcf1fe2b22cbd1c569e1"
+  }
+}
