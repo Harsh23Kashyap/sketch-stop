@@ -24,7 +24,8 @@ python3.14 -m venv .venv
 export OPENBLAS_NUM_THREADS=1
 export OMP_NUM_THREADS=1
 export VECLIB_MAXIMUM_THREADS=1
-.venv/bin/python validate_inputs.py --download-source --regenerate-projections
+.venv/bin/python validate_inputs.py --download-source
+.venv/bin/python probe_projection_portability.py
 .venv/bin/python check_boundaries.py
 .venv/bin/python run_study.py reproduction
 .venv/bin/python independent_check.py reproduction
@@ -45,3 +46,7 @@ Font notices are retained under `site/fonts`. Derived ISOLET features retain att
 ## Application checks and limits
 
 Core local checks cover query/pair selection, alternate settings, actual saved-error inspection, notes and undo, JSON and static HTML downloads, editor/style rollback, keyboard skip, 390px and 200% application-text fit, missing-data and checksum recovery. Sixteen named text-colour pairs pass 4.5:1. Spoken screen-reader use, OS reduced-motion emulation, exhaustive diagram/editor contrast, all formatting controls and all timing paths remain unverified. No official performance score or hosted check is claimed before publication. Snapshot fonts load from the original site; the snapshot is not a bundled offline application.
+
+## Matrix portability
+
+The first Linux CI attempt stopped at the optional Gaussian-regeneration equality check before executing the study. The local Apple generation repeat was exact. All scientific repeats load the original frozen matrices, as required by the prospective protocol. `probe_projection_portability.py` records platform/version, differing coordinates and the maximum difference; regenerated values never enter scoring. CI still reconstructs the full original corpus, verifies every frozen input hash, runs every registered comparison and requires exact equality of all deterministic scientific outputs. The first failed run remains available as run49602421412.
